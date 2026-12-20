@@ -1,0 +1,19 @@
+{
+  "name": "Ayush Patil — Java Backend Developer in Mumbai",
+  "short_name": "Ayush Patil",
+  "description": "Java backend developer in Mumbai building Spring Boot REST APIs and microservices. Explore projects, skills and contact details.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": ["portfolio", "developer", "technology"],
+  "background_color": "#202124",
+  "theme_color": "#1a73e8",
+  "icons": [
+    { "src": "favicon-32.png", "sizes": "32x32", "type": "image/png", "purpose": "any" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
