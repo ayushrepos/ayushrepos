@@ -97,9 +97,9 @@ html {
   background: var(--muted);
 }
 
-/* Smoothness: isolate header repaints so its bubble morph stays on its own layer */
+/* Smoothness: keep the header on its own layer without clipping the glass blur */
 header {
-  contain: layout paint;
+  isolation: isolate;
 }
 
 /* Motion timing helpers */

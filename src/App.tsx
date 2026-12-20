@@ -111,6 +111,7 @@ function SectionHead({ title, sub }: { title: string; sub: string }) {
 function Portfolio() {
   const [menu, setMenu] = useState(false);
   const [attached, setAttached] = useState(false);
+  const [isDesktop, setIsDesktop] = useState(false);
   const [filter, setFilter] = useState("All");
   const [snack, setSnack] = useState<string | null>(null);
   const [roleIdx, setRoleIdx] = useState(0);
@@ -119,6 +120,15 @@ function Portfolio() {
   const [ind, setInd] = useState({ l: 0, w: 0, o: 0 });
   const time = useMumbaiTime();
   const active = useScrollSpy(useMemo(() => tabs.map((t) => t.id), []));
+
+  /* The attached full-width bar is for desktop only; mobile keeps the floating pill */
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 768px)");
+    const sync = () => setIsDesktop(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
 
   /* Navbar bubble: floats at the top, attaches flat to the top edge after scrolling */
   useEffect(() => {
@@ -245,9 +255,9 @@ function Portfolio() {
         <div
           className="mx-auto flex h-16 items-center gap-2 bg-surface2/80 backdrop-blur-2xl backdrop-saturate-150 px-4 sm:px-5"
           style={{
-            width: attached && !menu ? "100vw" : "min(72rem, calc(100vw - 1.5rem))",
-            marginTop: attached && !menu ? 0 : 12,
-            borderRadius: attached && !menu ? "0 0 36px 36px" : "999px",
+            width: attached && isDesktop && !menu ? "100vw" : "min(72rem, calc(100vw - 1.5rem))",
+            marginTop: attached && isDesktop && !menu ? 0 : 12,
+            borderRadius: attached && isDesktop && !menu ? "0 0 36px 36px" : "999px",
             transition:
               "width 800ms cubic-bezier(0.2, 0, 0, 1), margin-top 800ms cubic-bezier(0.2, 0, 0, 1), border-radius 800ms cubic-bezier(0.2, 0, 0, 1)",
             willChange: "width, border-radius, margin-top",
@@ -308,7 +318,7 @@ function Portfolio() {
 
             {menu && (
           <nav
-            className="dropdown mx-auto mt-2 w-[calc(100vw-1.5rem)] max-w-6xl rounded-[32px] bg-bg/85 backdrop-blur-2xl backdrop-saturate-150 p-2 md:hidden"
+            className="dropdown mx-auto mt-2 w-[calc(100vw-1.5rem)] max-w-6xl rounded-[32px] border border-white/10 bg-surface2/55 p-2 shadow-[0_18px_50px_rgba(0,0,0,0.45)] backdrop-blur-3xl backdrop-saturate-150 md:hidden"
             aria-label="Mobile"
           >
             {tabs.map((t, i) => (
