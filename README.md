@@ -1,83 +1,56 @@
 # Ayush Patil
 
-Java Backend Developer based in Mumbai, India.
+Java Backend Developer from Mumbai, India. I build REST APIs, microservices and backends with Java and Spring Boot.
 
-I build REST APIs, microservices and data-driven backends with Java and Spring Boot. I care about clean design, clear service boundaries, strong tests and simple deployments.
+## Profile
 
-## Information
-
-- **Role:** Java Backend Developer
-- **Location:** Mumbai, India
-- **College:** PRP College of Engineering and Technology
-- **University:** Mumbai University
-- **Degree:** B.E. Computer Engineering
-- **Email:** ayushrepos@gmail.com
+| | |
+|---|---|
+| Role | Java Backend Developer |
+| Location | Mumbai, India |
+| Degree | B.E. Computer Engineering |
+| College | PRP College of Engineering and Technology |
+| University | Mumbai University |
+| Email | ayushrepos@gmail.com |
 
 ## Skills
 
-- **Languages and frameworks:** Java, Spring Boot, Spring MVC, Spring Security, Hibernate / JPA, JUnit, Mockito
-- **Data and messaging:** MySQL, PostgreSQL, MongoDB, Redis, Apache Kafka
-- **Tools and practices:** REST APIs, Microservices, Docker, Git and GitHub, Maven, Linux, Postman
+| Area | Stack |
+|---|---|
+| Languages and frameworks | Java, Spring Boot, Spring MVC, Spring Security, Hibernate / JPA, JUnit, Mockito |
+| Data and messaging | MySQL, PostgreSQL, MongoDB, Redis, Apache Kafka |
+| Tools and practices | REST APIs, Microservices, Docker, Git and GitHub, Maven, Linux, Postman |
 
 ## Projects
 
-> These are placeholder entries. Replace them with your real projects.
+Placeholder entries. Replace them with real projects.
 
-### PayFlow API
-Fintech backend, 2025
-
-Payments backend with idempotent transactions, JWT auth and a double-entry ledger built on Spring Boot.
-
-Tech: Java 21, Spring Boot, PostgreSQL, Redis
-
-### Shortly
-URL shortener service, 2025
-
-Link shortener with Base62 encoding, Redis caching and per-link click analytics.
-
-Tech: Spring Boot, Redis, MySQL, Docker
-
-### TaskForge
-Task management platform, 2024
-
-Task platform split into microservices that talk over Kafka, with an API gateway in front.
-
-Tech: Kafka, Spring Cloud, MongoDB, Docker
-
-### CampusConnect
-College portal, 2024
-
-Portal for notices, timetables and attendance with role-based access and an admin dashboard.
-
-Tech: Spring Security, Hibernate, MySQL, React
-
-### StockPulse
-Market data streaming, 2023
-
-Market dashboard backend that streams live price updates to clients over WebSockets.
-
-Tech: WebSocket, WebFlux, Kafka, Grafana
-
-### AuthKit
-Authentication starter, 2023
-
-Reusable auth starter with OAuth2, refresh-token rotation and rate limiting for Spring apps.
-
-Tech: OAuth2, JWT, Spring Security, JUnit
+| Project | Type | Year | Stack | What it does |
+|---|---|---|---|---|
+| PayFlow API | Fintech backend | 2025 | Java 21, Spring Boot, PostgreSQL, Redis | Payments backend with idempotent transactions, JWT auth and a double-entry ledger |
+| Shortly | URL shortener | 2025 | Spring Boot, Redis, MySQL, Docker | Link shortener with Base62 encoding, caching and per-link click analytics |
+| TaskForge | Microservices | 2024 | Kafka, Spring Cloud, MongoDB, Docker | Task platform split into services that talk over Kafka, with an API gateway |
+| CampusConnect | College portal | 2024 | Spring Security, Hibernate, MySQL, React | Notices, timetables and attendance with role-based access and an admin dashboard |
+| StockPulse | Real-time data | 2023 | WebSocket, WebFlux, Kafka, Grafana | Market dashboard backend that streams live price updates to clients |
+| AuthKit | Security starter | 2023 | OAuth2, JWT, Spring Security, JUnit | Reusable auth starter with token rotation and rate limiting for Spring apps |
 
 ## Services
 
-- **REST API development:** clean, versioned and documented APIs with Spring Boot and OpenAPI
-- **Microservices:** service boundaries, Kafka messaging and resilient calls between services
-- **Database design:** relational schemas, indexing and query tuning on MySQL and PostgreSQL
-- **Auth and security:** JWT, OAuth2 and role-based access control
-- **Testing and quality:** JUnit, Mockito and integration tests
-- **DevOps basics:** Dockerised services, CI pipelines and repeatable deployments
+| Service | What I do |
+|---|---|
+| REST API development | Clean, versioned APIs with Spring Boot and OpenAPI |
+| Microservices | Service boundaries, Kafka messaging and resilient calls |
+| Database design | Schemas, indexing and query tuning on MySQL and PostgreSQL |
+| Auth and security | JWT, OAuth2 and role-based access control |
+| Testing and quality | JUnit, Mockito and integration tests |
+| DevOps basics | Docker services, CI pipelines and repeatable deployments |
 
 ## Links
 
-- GitHub: [github.com/ayushrepos](https://github.com/ayushrepos)
-- LinkedIn: [linkedin.com/in/ayushrepos](https://www.linkedin.com/in/ayushrepos)
-- Instagram: [@ayushrepos](https://www.instagram.com/ayushrepos)
-- Twitter: [@ayushrepos](https://twitter.com/ayushrepos)
-- Email: [ayushrepos@gmail.com](mailto:ayushrepos@gmail.com)
+| | |
+|---|---|
+| GitHub | [github.com/ayushrepos](https://github.com/ayushrepos) |
+| LinkedIn | [linkedin.com/in/ayushrepos](https://www.linkedin.com/in/ayushrepos) |
+| Instagram | [@ayushrepos](https://www.instagram.com/ayushrepos) |
+| Twitter | [@ayushrepos](https://twitter.com/ayushrepos) |
+| Email | [ayushrepos@gmail.com](mailto:ayushrepos@gmail.com) |
