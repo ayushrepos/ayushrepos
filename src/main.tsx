@@ -32,7 +32,7 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean
             <button type="button" className="btn btn-filled" onClick={() => window.location.reload()}>
               Reload page
             </button>
-            <a href="/" className="btn btn-gray">
+            <a href={import.meta.env.BASE_URL} className="btn btn-gray">
               Back to homepage
             </a>
           </div>

@@ -730,10 +730,10 @@ function NotFoundPage() {
         projects.
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
-        <a href="/" className="btn btn-filled">
+        <a href={import.meta.env.BASE_URL} className="btn btn-filled">
           Back to homepage
         </a>
-        <a href="/#work" className="btn btn-gray">
+        <a href={`${import.meta.env.BASE_URL}#work`} className="btn btn-gray">
           Explore projects
         </a>
       </div>
@@ -752,12 +752,17 @@ const validHashes = [
   "ball",
 ];
 
+const BASE = import.meta.env.BASE_URL;
+
 function currentIsNotFound() {
-  const path = window.location.pathname;
-  if (path === "/index.html") return false;
-  if (path !== "/") return true;
-  const hash = window.location.hash.slice(1);
-  return hash !== "" && !validHashes.includes(hash);
+  const pathname = window.location.pathname;
+  const root = BASE.replace(/\/$/, "");
+  const path = root && pathname.startsWith(root) ? pathname.slice(root.length) : pathname;
+  if (path === "" || path === "/" || path === "/index.html") {
+    const hash = window.location.hash.slice(1);
+    return hash !== "" && !validHashes.includes(hash);
+  }
+  return true;
 }
 
 export default function App() {

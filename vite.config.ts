@@ -106,6 +106,8 @@ Sitemap: ${site}/sitemap.xml
 
 // https://vite.dev/config/
 export default defineConfig({
+  // Set BASE_PATH when the site lives in a subfolder, for example BASE_PATH=/ayushrepos/
+  base: process.env.BASE_PATH || "/",
   plugins: [react(), tailwindcss(), viteSingleFile(), seoPlugin(siteUrl)],
   resolve: {
     alias: {

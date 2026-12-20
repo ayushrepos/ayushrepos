@@ -2,7 +2,7 @@
 <browserconfig>
   <msapplication>
     <tile>
-      <square150x150logo src="/apple-touch-icon.png"/>
+      <square150x150logo src="apple-touch-icon.png"/>
       <TileColor>#1a73e8</TileColor>
     </tile>
   </msapplication>
