@@ -409,30 +409,13 @@ header {
   transform: translateY(-6px);
 }
 
-/* ---------- Tone icons + logo dots ---------- */
+/* ---------- Tone icons ---------- */
 .tone-icon {
   transition: transform 0.3s var(--ease-spring), background-color 0.2s var(--ease-emph);
 }
 .group:hover .tone-icon {
   transform: rotate(-6deg) scale(1.08);
 }
-.logo-dots i {
-  display: block;
-  transition: transform 0.3s var(--ease-spring);
-}
-.logo-dots i:nth-child(2) {
-  transition-delay: 40ms;
-}
-.logo-dots i:nth-child(3) {
-  transition-delay: 80ms;
-}
-.logo-dots i:nth-child(4) {
-  transition-delay: 120ms;
-}
-.group:hover .logo-dots i {
-  transform: scale(1.3) rotate(25deg);
-}
-
 /* ---------- Hero letters: springy stagger, playful hover ---------- */
 .hero-letter {
   display: inline-block;

@@ -277,12 +277,6 @@ function Portfolio() {
             href="#top"
             className="group flex items-center gap-3 rounded-full px-2 py-1 transition-transform duration-500 t-spring hover:scale-[1.04] active:scale-95"
           >
-            <span className="logo-dots grid grid-cols-2 gap-[3px]" aria-hidden>
-              <i className="h-2.5 w-2.5 rounded-full bg-gblue" />
-              <i className="h-2.5 w-2.5 rounded-full bg-gred" />
-              <i className="h-2.5 w-2.5 rounded-full bg-gyellow" />
-              <i className="h-2.5 w-2.5 rounded-full bg-ggreen" />
-            </span>
             <span className="text-base font-medium text-fg">Ayush Patil</span>
           </a>
 
@@ -638,12 +632,6 @@ function Portfolio() {
               href="#top"
               className="group flex items-center gap-3 rounded-full py-1 pr-2 transition-transform duration-500 t-spring hover:scale-[1.03] active:scale-95"
             >
-              <span className="logo-dots grid grid-cols-2 gap-[3px]" aria-hidden>
-                <i className="h-2.5 w-2.5 rounded-full bg-gblue" />
-                <i className="h-2.5 w-2.5 rounded-full bg-gred" />
-                <i className="h-2.5 w-2.5 rounded-full bg-gyellow" />
-                <i className="h-2.5 w-2.5 rounded-full bg-ggreen" />
-              </span>
               <span className="text-base font-medium text-fg">
                 Ayush <span className="text-muted">Patil</span>
               </span>
