@@ -1,7 +1,7 @@
 import { Component, StrictMode, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
-import App from "./App";
+import App, { siteRootPath } from "./App";
 
 /** Catches render errors and shows a friendly fallback instead of a blank page. */
 class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
@@ -32,7 +32,7 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean
             <button type="button" className="btn btn-filled" onClick={() => window.location.reload()}>
               Reload page
             </button>
-            <a href={import.meta.env.BASE_URL} className="btn btn-gray">
+            <a href={`${siteRootPath()}/`} className="btn btn-gray">
               Back to homepage
             </a>
           </div>

@@ -699,6 +699,8 @@ function NotFoundPage() {
     };
   }, []);
 
+  const home = `${siteRootPath()}/`;
+
   return (
     <main className="relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden bg-bg px-6 py-20 text-center">
       <p aria-hidden className="text-[clamp(4.5rem,14vw,9rem)] font-normal leading-none tracking-[-0.04em]">
@@ -718,10 +720,10 @@ function NotFoundPage() {
         projects.
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
-        <a href={import.meta.env.BASE_URL} className="btn btn-filled">
+        <a href={home} className="btn btn-filled">
           Back to homepage
         </a>
-        <a href={`${import.meta.env.BASE_URL}#work`} className="btn btn-gray">
+        <a href={`${home}#work`} className="btn btn-gray">
           Explore projects
         </a>
       </div>
@@ -740,11 +742,25 @@ const validHashes = [
   "ball",
 ];
 
-const BASE = import.meta.env.BASE_URL;
+// Folder that holds the site, without a trailing slash (for example "/ayushrepos").
+// The single-file build sets BASE_URL to "./", so fall back to the canonical URL.
+export function siteRootPath() {
+  const raw = import.meta.env.BASE_URL || "/";
+  if (raw.startsWith("/")) return raw.replace(/\/$/, "");
+  const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.href;
+  if (canonical) {
+    try {
+      return new URL(canonical).pathname.replace(/\/$/, "");
+    } catch {
+      // Use no root below.
+    }
+  }
+  return "";
+}
 
 function currentIsNotFound() {
   const pathname = window.location.pathname;
-  const root = BASE.replace(/\/$/, "");
+  const root = siteRootPath();
   const path = root && pathname.startsWith(root) ? pathname.slice(root.length) : pathname;
   if (path === "" || path === "/" || path === "/index.html") {
     const hash = window.location.hash.slice(1);
