@@ -26,7 +26,7 @@ const tabs = [
 
 const rotating = [
   "scalable REST APIs",
-  "Spring Boot microservices",
+  "ASP.NET Core microservices",
   "reliable backend systems",
   "clean database schemas",
 ];
@@ -200,12 +200,12 @@ function Portfolio() {
     () => [
       { label: "projects", keywords: "work portfolio featured", run: () => goTo("work") },
       { label: "about Ayush Patil", keywords: "bio who education college", run: () => goTo("about") },
-      { label: "skills", keywords: "tech stack java spring tools", run: () => goTo("skills") },
+      { label: "skills", keywords: "tech stack c# dotnet .net asp.net sql tools", run: () => goTo("skills") },
       { label: "services", keywords: "what i do hire", run: () => goTo("services") },
       { label: "contact", keywords: "email hire reach message", run: () => goTo("contact") },
-      { label: "Java backend developer Mumbai", keywords: "ayush", run: () => goTo("about") },
+      { label: "C# .NET backend developer Mumbai", keywords: "ayush dotnet csharp", run: () => goTo("about") },
       { label: "PRP College of Engineering and Technology", keywords: "education university mumbai", run: () => goTo("about") },
-      { label: "Spring Boot projects", keywords: "java api microservices", run: () => goTo("work") },
+      { label: "ASP.NET Core projects", keywords: "c# dotnet api microservices", run: () => goTo("work") },
       { label: "ayushrepos github", keywords: "code repos", icon: "code", run: () => window.open("https://github.com/ayushrepos", "_blank") },
       { label: "ayushrepos@gmail.com", keywords: "mail email", icon: "mail", run: copyEmail },
       ...projects.map((p) => ({
@@ -222,7 +222,7 @@ function Portfolio() {
     () => [
       { label: "Featured projects", icon: "history", run: () => goTo("work") },
       { label: "About Ayush Patil", icon: "history", run: () => goTo("about") },
-      { label: "Java & Spring Boot skills", icon: "history", run: () => goTo("skills") },
+      { label: "C# & .NET skills", icon: "history", run: () => goTo("skills") },
       { label: "Contact Ayush", icon: "history", run: () => goTo("contact") },
     ],
     [goTo]
@@ -358,7 +358,7 @@ function Portfolio() {
             </h1>
 
             <p className="mt-5 text-lg font-medium text-fg/75 sm:text-2xl sm:leading-9">
-              Java Backend Developer <span className="text-muted">from Mumbai</span>
+              C# / .NET Backend Developer <span className="text-muted">from Mumbai</span>
             </p>
             <p className="word-stage mt-1.5 flex h-9 items-center justify-center gap-2 text-base sm:text-[22px]">
               <span className="text-muted">I build</span>
@@ -441,7 +441,7 @@ function Portfolio() {
               <Reveal>
                 <div className="space-y-5 text-base leading-7 text-muted sm:text-lg sm:leading-8">
                   <p>
-                    I'm <span className="text-fg">Ayush Patil</span>, a Java developer from Mumbai. I enjoy designing
+                    I'm <span className="text-fg">Ayush Patil</span>, a C# and .NET developer from Mumbai. I enjoy designing
                     the APIs, data models and services that make an application feel fast and dependable.
                   </p>
                   <p>

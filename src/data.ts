@@ -1,6 +1,6 @@
 export const profile = {
   name: "Ayush Patil",
-  role: "Java Backend Developer",
+  role: "C# / .NET Backend Developer",
   location: "Mumbai, India",
   email: "ayushrepos@gmail.com",
   college: "PRP College of Engineering and Technology",
@@ -39,8 +39,8 @@ export const projects: Project[] = [
     kind: "Fintech backend",
     year: "2025",
     description:
-      "Placeholder payments backend with idempotent transactions, JWT auth and a double-entry ledger built on Spring Boot.",
-    tags: ["Java 21", "Spring Boot", "PostgreSQL", "Redis"],
+      "Placeholder payments backend with idempotent transactions, JWT auth and a double-entry ledger built on ASP.NET Core.",
+    tags: ["C#", "ASP.NET Core", "PostgreSQL", "Redis"],
     tone: "blue",
     href: "https://github.com/ayushrepos",
   },
@@ -52,7 +52,7 @@ export const projects: Project[] = [
     year: "2025",
     description:
       "Placeholder link shortener with Base62 encoding, Redis caching and per-link click analytics.",
-    tags: ["Spring Boot", "Redis", "MySQL", "Docker"],
+    tags: ["C#", "ASP.NET Core", "Redis", "MySQL"],
     tone: "red",
     href: "https://github.com/ayushrepos",
   },
@@ -63,8 +63,8 @@ export const projects: Project[] = [
     kind: "Task management platform",
     year: "2024",
     description:
-      "Placeholder task platform split into microservices that talk over Kafka, with an API gateway in front.",
-    tags: ["Kafka", "Spring Cloud", "MongoDB", "Docker"],
+      "Placeholder task platform split into microservices that talk over RabbitMQ, with a YARP API gateway in front.",
+    tags: ["C#", "RabbitMQ", "MassTransit", "MongoDB"],
     tone: "green",
     href: "https://github.com/ayushrepos",
   },
@@ -76,7 +76,7 @@ export const projects: Project[] = [
     year: "2024",
     description:
       "Placeholder portal for notices, timetables and attendance with role-based access and an admin dashboard.",
-    tags: ["Spring Security", "Hibernate", "MySQL", "React"],
+    tags: ["ASP.NET Core", "EF Core", "SQL Server", "Blazor"],
     tone: "yellow",
     href: "https://github.com/ayushrepos",
   },
@@ -87,8 +87,8 @@ export const projects: Project[] = [
     kind: "Market data streaming",
     year: "2023",
     description:
-      "Placeholder market dashboard backend that streams live price updates to clients over WebSockets.",
-    tags: ["WebSocket", "WebFlux", "Kafka", "Grafana"],
+      "Placeholder market dashboard backend that streams live price updates to clients over SignalR WebSockets.",
+    tags: ["SignalR", "ASP.NET Core", "RabbitMQ", "Grafana"],
     tone: "blue",
     href: "https://github.com/ayushrepos",
   },
@@ -99,8 +99,8 @@ export const projects: Project[] = [
     kind: "Authentication starter",
     year: "2023",
     description:
-      "Placeholder reusable auth starter with OAuth2, refresh-token rotation and rate limiting for Spring apps.",
-    tags: ["OAuth2", "JWT", "Spring Security", "JUnit"],
+      "Placeholder reusable auth starter with OAuth2, refresh-token rotation and rate limiting for ASP.NET Core apps.",
+    tags: ["OAuth2", "JWT", "ASP.NET Core Identity", "xUnit"],
     tone: "green",
     href: "https://github.com/ayushrepos",
   },
@@ -109,11 +109,11 @@ export const projects: Project[] = [
 export const categories = ["All", ...Array.from(new Set(projects.map((p) => p.category)))];
 
 export const services: { icon: string; tone: Tone; title: string; text: string }[] = [
-  { icon: "api", tone: "blue", title: "REST API development", text: "Clean, versioned and documented APIs with Spring Boot and OpenAPI." },
-  { icon: "hub", tone: "red", title: "Microservices", text: "Service boundaries, Kafka messaging and resilient inter-service calls." },
-  { icon: "database", tone: "yellow", title: "Database design", text: "Relational schemas, indexing and query tuning on MySQL and PostgreSQL." },
+  { icon: "api", tone: "blue", title: "REST API development", text: "Clean, versioned and documented APIs with ASP.NET Core and OpenAPI." },
+  { icon: "hub", tone: "red", title: "Microservices", text: "Service boundaries, RabbitMQ messaging and resilient inter-service calls." },
+  { icon: "database", tone: "yellow", title: "Database design", text: "Relational schemas, indexing and query tuning on SQL Server, PostgreSQL and MySQL." },
   { icon: "encrypted", tone: "green", title: "Auth & security", text: "JWT, OAuth2 and role-based access control done the right way." },
-  { icon: "bug_report", tone: "blue", title: "Testing & quality", text: "JUnit, Mockito and integration tests that keep releases uneventful." },
+  { icon: "bug_report", tone: "blue", title: "Testing & quality", text: "xUnit, Moq and integration tests that keep releases uneventful." },
   { icon: "deployed_code", tone: "red", title: "DevOps basics", text: "Dockerised services, CI pipelines and simple, repeatable deployments." },
 ];
 
@@ -122,18 +122,18 @@ export const skillGroups = [
     icon: "code",
     tone: "blue" as Tone,
     title: "Languages & frameworks",
-    items: ["Java", "Spring Boot", "Spring MVC", "Spring Security", "Hibernate / JPA", "JUnit", "Mockito"],
+    items: ["C#", ".NET 8", "ASP.NET Core", "Entity Framework Core", "LINQ", "xUnit", "Moq"],
   },
   {
     icon: "storage",
     tone: "green" as Tone,
-    title: "Data & messaging",
-    items: ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Apache Kafka"],
+    title: "Databases & messaging",
+    items: ["SQL Server", "PostgreSQL", "MySQL", "MongoDB", "Redis", "RabbitMQ"],
   },
   {
     icon: "build",
     tone: "yellow" as Tone,
     title: "Tools & practices",
-    items: ["REST APIs", "Microservices", "Docker", "Git & GitHub", "Maven", "Linux", "Postman"],
+    items: ["REST APIs", "Microservices", "Docker", "Git & GitHub", "NuGet", "Linux", "Postman"],
   },
 ];

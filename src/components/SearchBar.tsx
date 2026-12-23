@@ -252,7 +252,7 @@ export function SearchBar({ items, defaults }: { items: Suggestion[]; defaults: 
             <div className="mt-1 pb-3 pt-2">
             {results.length === 0 ? (
               <p className="px-5 py-3 text-sm text-muted">
-                No matches. Try “projects”, “spring”, “skills” or “contact”.
+                No matches. Try “projects”, “c#”, “skills” or “contact”.
               </p>
             ) : (
               <ul key={open ? "open" : "closed"} role="listbox" className="px-2">
