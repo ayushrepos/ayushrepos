@@ -360,9 +360,9 @@ function Portfolio() {
             <p className="mt-5 text-lg font-medium text-fg/75 sm:text-2xl sm:leading-9">
               C# / .NET Backend Developer <span className="text-muted">from Mumbai</span>
             </p>
-            <p className="word-stage mt-1.5 flex h-9 items-center justify-center gap-2 text-base sm:text-[22px]">
+            <p className="word-stage mt-1.5 flex flex-col items-center justify-center gap-0.5 text-base sm:h-9 sm:flex-row sm:items-center sm:gap-2 sm:text-[22px]">
               <span className="text-muted">I build</span>
-              <span className="inline-grid text-left">
+              <span className="inline-grid text-center sm:text-left">
                 {rotating.map((w, i) => (
                   <span
                     key={w}
