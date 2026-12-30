@@ -33,8 +33,6 @@ C# and .NET backend developer from Mumbai, India. I build REST APIs, microservic
 
 ## Projects
 
-Placeholder entries. Replace them with real projects.
-
 | Project | Type | Year | Stack | What it does |
 |---|---|---|---|---|
 | PayFlow API | Fintech backend | 2025 | C#, ASP.NET Core, PostgreSQL, Redis | Payments backend with idempotent transactions, JWT auth and a double-entry ledger |
