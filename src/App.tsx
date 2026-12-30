@@ -402,7 +402,7 @@ function Portfolio() {
           <div className="mx-auto max-w-7xl px-5 py-16 sm:px-6 sm:py-24">
             <SectionHead
               title="Featured projects"
-              sub="A selection of backend systems, APIs and full-stack apps. These are placeholders for now — real case studies are on the way."
+              sub="A selection of backend systems, APIs and full-stack apps - from real projects to prototypes in progress."
             />
             <Reveal className="mb-10 flex flex-wrap gap-2">
               {categories.map((c) => (

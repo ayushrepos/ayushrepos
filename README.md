@@ -35,7 +35,7 @@ C# and .NET backend developer from Mumbai, India. I build REST APIs, microservic
 
 | Project | Type | Year | Stack | What it does |
 |---|---|---|---|---|
-| PayFlow API | Fintech backend | 2025 | C#, ASP.NET Core, PostgreSQL, Redis | Payments backend with idempotent transactions, JWT auth and a double-entry ledger |
+| RoboNET | E-commerce store | 2026 | C#, ASP.NET Core MVC, MySQL, Identity | Robotics parts store with admin panel, phone OTP verification and cash on delivery checkout |
 | Shortly | URL shortener | 2025 | C#, ASP.NET Core, Redis, MySQL | Link shortener with Base62 encoding, caching and per-link click analytics |
 | TaskForge | Microservices | 2024 | C#, RabbitMQ, MassTransit, MongoDB | Task platform split into services that talk over RabbitMQ, with a YARP API gateway |
 | CampusConnect | College portal | 2024 | ASP.NET Core, EF Core, SQL Server, Blazor | Notices, timetables and attendance with role-based access and an admin dashboard |

@@ -28,21 +28,23 @@ export type Project = {
   tags: string[];
   tone: Tone;
   href: string;
+  image?: string;
 };
 
-// Placeholder projects — swap with real ones later.
+// First project is live; the rest are placeholders to swap later.
 export const projects: Project[] = [
   {
-    id: "payflow",
-    title: "PayFlow API",
-    category: "REST API",
-    kind: "Fintech backend",
-    year: "2025",
+    id: "robonet",
+    title: "RoboNET",
+    category: "Full-stack",
+    kind: "Robotics parts e-commerce store",
+    year: "2026",
     description:
-      "Placeholder payments backend with idempotent transactions, JWT auth and a double-entry ledger built on ASP.NET Core.",
-    tags: ["C#", "ASP.NET Core", "PostgreSQL", "Redis"],
+      "Robotics and electronics parts store built with ASP.NET Core MVC and MySQL, with an admin panel, phone OTP verification and cash on delivery checkout.",
+    tags: ["C#", "ASP.NET Core MVC", "MySQL", "Identity"],
     tone: "blue",
-    href: "https://github.com/ayushrepos",
+    href: "https://github.com/ayushrepos/RoboNET",
+    image: "/projects/robonet-home.jpg",
   },
   {
     id: "shortly",
