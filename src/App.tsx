@@ -415,7 +415,7 @@ function Portfolio() {
 
             <div key={filter} className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {visible.map((p) => (
-                <Reveal key={p.id} className={cn("h-full", Boolean(p.images?.length) && "md:col-span-2")}>
+                <Reveal key={p.id} className="h-full">
                   <ProjectCard p={p} />
                 </Reveal>
               ))}
