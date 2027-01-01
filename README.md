@@ -36,11 +36,27 @@ C# and .NET backend developer from Mumbai, India. I build REST APIs, microservic
 | Project | Type | Year | Stack | What it does |
 |---|---|---|---|---|
 | RoboNET | E-commerce store | 2026 | C#, ASP.NET Core MVC, MySQL, Identity | Robotics parts store with admin panel, phone OTP verification and cash on delivery checkout |
-| Shortly | URL shortener | 2025 | C#, ASP.NET Core, Redis, MySQL | Link shortener with Base62 encoding, caching and per-link click analytics |
+| [BlastCars (Riot Karts)](https://blastcars.ayushrepos.workers.dev/) | Browser game | 2027 | TypeScript, WebGL, Cloudflare Workers, Durable Objects | 3D arena kart battle game with rockets, drifting and 4-letter online rooms |
 | TaskForge | Microservices | 2024 | C#, RabbitMQ, MassTransit, MongoDB | Task platform split into services that talk over RabbitMQ, with a YARP API gateway |
 | CampusConnect | College portal | 2024 | ASP.NET Core, EF Core, SQL Server, Blazor | Notices, timetables and attendance with role-based access and an admin dashboard |
 | StockPulse | Real-time data | 2023 | SignalR, ASP.NET Core, RabbitMQ, Grafana | Market dashboard backend that streams live price updates to clients |
 | AuthKit | Security starter | 2023 | OAuth2, JWT, ASP.NET Core Identity, xUnit | Reusable auth starter with token rotation and rate limiting for ASP.NET Core apps |
+
+### RoboNET preview
+
+| Storefront | Shop by category |
+|---|---|
+| ![RoboNET storefront home page](public/projects/robonet-home.jpg) | ![RoboNET shop-by-category page](public/projects/robonet-catalog.jpg) |
+| **Order cart** | **Admin dashboard** |
+| ![RoboNET order cart](public/projects/robonet-cart.jpg) | ![RoboNET admin dashboard](public/projects/robonet-admin.jpg) |
+
+### BlastCars (Riot Karts) preview
+
+| Main menu | Battle setup |
+|---|---|
+| ![Riot Karts main menu](public/projects/blastcars-menu.jpg) | ![Riot Karts battle setup](public/projects/blastcars-play.jpg) |
+| **Garage** | **Gameplay** |
+| ![Riot Karts garage](public/projects/blastcars-garage.jpg) | ![Riot Karts gameplay](public/projects/blastcars-game.jpg) |
 
 ## Services
 

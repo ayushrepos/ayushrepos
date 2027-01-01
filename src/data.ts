@@ -18,6 +18,11 @@ export const socials = [
 
 export type Tone = "blue" | "red" | "yellow" | "green";
 
+export type ProjectImage = {
+  src: string;
+  alt: string;
+};
+
 export type Project = {
   id: string;
   title: string;
@@ -28,10 +33,13 @@ export type Project = {
   tags: string[];
   tone: Tone;
   href: string;
-  image?: string;
+  cta?: string;
+  images?: ProjectImage[];
 };
 
-// First project is live; the rest are placeholders to swap later.
+const projectAsset = (file: string) => `${import.meta.env.BASE_URL}projects/${file}`;
+
+// The first two projects are live; the rest are placeholders to swap later.
 export const projects: Project[] = [
   {
     id: "robonet",
@@ -44,19 +52,55 @@ export const projects: Project[] = [
     tags: ["C#", "ASP.NET Core MVC", "MySQL", "Identity"],
     tone: "blue",
     href: "https://github.com/ayushrepos/RoboNET",
-    image: "/projects/robonet-home.jpg",
+    images: [
+      {
+        src: projectAsset("robonet-home.jpg"),
+        alt: "RoboNET storefront home page with hero slideshow and shop-by-category grid",
+      },
+      {
+        src: projectAsset("robonet-catalog.jpg"),
+        alt: "RoboNET shop-by-category page listing 23 robotics and electronics categories",
+      },
+      {
+        src: projectAsset("robonet-cart.jpg"),
+        alt: "RoboNET order page with a product in the cart and order total",
+      },
+      {
+        src: projectAsset("robonet-admin.jpg"),
+        alt: "RoboNET admin dashboard showing product, category and stock statistics",
+      },
+    ],
   },
   {
-    id: "shortly",
-    title: "Shortly",
-    category: "REST API",
-    kind: "URL shortener service",
-    year: "2025",
+    id: "blastcars",
+    title: "BlastCars (Riot Karts)",
+    category: "Game",
+    kind: "3D browser kart battle game",
+    year: "2027",
     description:
-      "Placeholder link shortener with Base62 encoding, Redis caching and per-link click analytics.",
-    tags: ["C#", "ASP.NET Core", "Redis", "MySQL"],
+      "Riot Karts is a 3D arena kart battle game you play in the browser - drift for boost, fire rockets and join friends with a 4-letter room code. No downloads, accounts or database.",
+    tags: ["TypeScript", "WebGL", "Cloudflare Workers", "Durable Objects"],
     tone: "red",
-    href: "https://github.com/ayushrepos",
+    href: "https://blastcars.ayushrepos.workers.dev/",
+    cta: "Play now",
+    images: [
+      {
+        src: projectAsset("blastcars-menu.jpg"),
+        alt: "Riot Karts main menu with the play, garage and online options over a 3D desert arena",
+      },
+      {
+        src: projectAsset("blastcars-play.jpg"),
+        alt: "Battle setup screen with free-for-all, team battle and practice modes plus arena selection",
+      },
+      {
+        src: projectAsset("blastcars-garage.jpg"),
+        alt: "Garage screen showing kart stats, paint jobs and the equipped red kart on a podium",
+      },
+      {
+        src: projectAsset("blastcars-game.jpg"),
+        alt: "Live 3D desert arena battle with scoreboard, timer and the player's kart",
+      },
+    ],
   },
   {
     id: "taskforge",
