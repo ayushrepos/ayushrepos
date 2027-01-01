@@ -51,15 +51,22 @@ export function ProjectCard({ p }: { p: Project }) {
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
-          <img
-            key={images[index].src}
-            src={images[index].src}
-            alt={images[index].alt}
-            loading="lazy"
-            decoding="async"
-            draggable={false}
-            className="aspect-[16/10] w-full select-none object-cover object-top"
-          />
+          <div
+            className="flex transition-transform duration-500 ease-out will-change-transform"
+            style={{ transform: `translateX(-${index * 100}%)` }}
+          >
+            {images.map((img) => (
+              <img
+                key={img.src}
+                src={img.src}
+                alt={img.alt}
+                loading="lazy"
+                decoding="async"
+                draggable={false}
+                className="aspect-[16/10] w-full shrink-0 select-none object-cover object-top"
+              />
+            ))}
+          </div>
 
           {images.length > 1 && (
             <>
