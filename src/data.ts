@@ -42,36 +42,6 @@ const projectAsset = (file: string) => `${import.meta.env.BASE_URL}projects/${fi
 // The first two projects are live; the rest are placeholders to swap later.
 export const projects: Project[] = [
   {
-    id: "robonet",
-    title: "RoboNET",
-    category: "Full-stack",
-    kind: "Robotics parts e-commerce store",
-    year: "2026",
-    description:
-      "Robotics and electronics parts store built with ASP.NET Core MVC and MySQL, with an admin panel, phone OTP verification and cash on delivery checkout.",
-    tags: ["C#", "ASP.NET Core MVC", "MySQL", "Identity"],
-    tone: "blue",
-    href: "https://github.com/ayushrepos/RoboNET",
-    images: [
-      {
-        src: projectAsset("robonet-home.jpg"),
-        alt: "RoboNET storefront home page with hero slideshow and shop-by-category grid",
-      },
-      {
-        src: projectAsset("robonet-catalog.jpg"),
-        alt: "RoboNET shop-by-category page listing 23 robotics and electronics categories",
-      },
-      {
-        src: projectAsset("robonet-cart.jpg"),
-        alt: "RoboNET order page with a product in the cart and order total",
-      },
-      {
-        src: projectAsset("robonet-admin.jpg"),
-        alt: "RoboNET admin dashboard showing product, category and stock statistics",
-      },
-    ],
-  },
-  {
     id: "blastcars",
     title: "BlastCars (Riot Karts)",
     category: "Game",
@@ -99,6 +69,36 @@ export const projects: Project[] = [
       {
         src: projectAsset("blastcars-game.jpg"),
         alt: "Live 3D desert arena battle with scoreboard, timer and the player's kart",
+      },
+    ],
+  },
+  {
+    id: "robonet",
+    title: "RoboNET",
+    category: "Full-stack",
+    kind: "Robotics parts e-commerce store",
+    year: "2026",
+    description:
+      "Robotics and electronics parts store built with ASP.NET Core MVC and MySQL, with an admin panel, phone OTP verification and cash on delivery checkout.",
+    tags: ["C#", "ASP.NET Core MVC", "MySQL", "Identity"],
+    tone: "blue",
+    href: "https://github.com/ayushrepos/RoboNET",
+    images: [
+      {
+        src: projectAsset("robonet-home.jpg"),
+        alt: "RoboNET storefront home page with hero slideshow and shop-by-category grid",
+      },
+      {
+        src: projectAsset("robonet-catalog.jpg"),
+        alt: "RoboNET shop-by-category page listing 23 robotics and electronics categories",
+      },
+      {
+        src: projectAsset("robonet-cart.jpg"),
+        alt: "RoboNET order page with a product in the cart and order total",
+      },
+      {
+        src: projectAsset("robonet-admin.jpg"),
+        alt: "RoboNET admin dashboard showing product, category and stock statistics",
       },
     ],
   },
