@@ -1,4 +1,4 @@
-import { useRef, useState, type TouchEvent } from "react";
+import { useEffect, useRef, useState, type TouchEvent } from "react";
 import type { Project } from "../data";
 import { Icon } from "./Icons";
 
@@ -6,7 +6,14 @@ export function ProjectCard({ p }: { p: Project }) {
   const images = p.images ?? [];
   const hasImages = images.length > 0;
   const [index, setIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
+
+  useEffect(() => {
+    if (images.length <= 1 || paused) return;
+    const id = window.setTimeout(() => setIndex((i) => (i + 1) % images.length), 4000);
+    return () => window.clearTimeout(id);
+  }, [images.length, index, paused]);
 
   const showPrev = () => setIndex((i) => (i - 1 + images.length) % images.length);
   const showNext = () => setIndex((i) => (i + 1) % images.length);
@@ -14,9 +21,11 @@ export function ProjectCard({ p }: { p: Project }) {
   const onTouchStart = (e: TouchEvent) => {
     const t = e.touches[0];
     touchStart.current = { x: t.clientX, y: t.clientY };
+    setPaused(true);
   };
 
   const onTouchEnd = (e: TouchEvent) => {
+    setPaused(false);
     if (!touchStart.current) return;
     const t = e.changedTouches[0];
     const dx = t.clientX - touchStart.current.x;
@@ -38,6 +47,9 @@ export function ProjectCard({ p }: { p: Project }) {
           className="relative overflow-hidden bg-surface2"
           onTouchStart={onTouchStart}
           onTouchEnd={onTouchEnd}
+          onTouchCancel={() => setPaused(false)}
+          onMouseEnter={() => setPaused(true)}
+          onMouseLeave={() => setPaused(false)}
         >
           <img
             key={images[index].src}
